@@ -1,0 +1,935 @@
+
+/* =========================================
+   ELITE ACADEMIC PROGRAM
+   PREMIUM WEBSITE DESIGN
+========================================= */
+
+:root {
+    --navy: #0B1F4D;
+    --navy-dark: #071633;
+    --gold: #D4AF37;
+    --cream: #F5F1E8;
+    --white: #FFFFFF;
+    --light: #F4F6FA;
+    --text: #26334A;
+    --muted: #68758A;
+    --border: #E5E9F0;
+    --shadow: 0 15px 40px rgba(11, 31, 77, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: var(--navy);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--gold);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 55px;
+    padding: 100px 8%;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(212,175,55,0.12), transparent 30%),
+        linear-gradient(120deg, var(--navy-dark), var(--navy));
+    color: var(--white);
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+    letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 560px;
+    color: #E0E7F2;
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+    border: 1px solid var(--gold);
+}
+
+.btn-primary:hover {
+    background: var(--white);
+    border-color: var(--white);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.btn-secondary {
+    color: var(--white);
+    border: 1px solid rgba(212,175,55,0.8);
+}
+
+.btn-secondary:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    max-width: 760px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about {
+    padding: 100px 12%;
+    text-align: center;
+    background: var(--white);
+}
+
+.about .section-heading {
+    max-width: 850px;
+}
+
+.about .section-heading p {
+    line-height: 1.9;
+}
+
+/* =========================================
+   PROGRAMMES
+========================================= */
+
+.programmes {
+    padding: 110px 8%;
+    background: var(--cream);
+}
+
+.programme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+.programme-card {
+    position: relative;
+    background: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(11, 31, 77, 0.06);
+    box-shadow: 0 8px 25px rgba(11, 31, 77, 0.07);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+/* GOLD ACCENT */
+.programme-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--gold);
+    z-index: 2;
+}
+
+/* CARD HOVER EFFECT */
+.programme-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(11, 31, 77, 0.15);
+}
+
+/* PROGRAMME IMAGES */
+.programme-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.programme-card:hover img {
+    transform: scale(1.04);
+}
+
+/* CARD CONTENT */
+.card-content {
+    padding: 30px;
+}
+
+.card-content h3 {
+    color: var(--navy);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.card-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   WHY CHOOSE EAP
+========================================= */
+
+.why-eap {
+    padding: 110px 8%;
+    background: var(--navy);
+}
+
+.why-eap .section-heading h2 {
+    color: var(--white);
+}
+
+.why-eap .section-heading p {
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.why-eap .eyebrow {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature {
+    padding: 38px 30px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 14px;
+    transition: transform 0.3s ease,
+                background 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.10);
+}
+
+.feature-number {
+    display: block;
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.feature h3 {
+    color: var(--white);
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.feature p {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .why-eap {
+        padding: 75px 6%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact {
+    text-align: center;
+    padding: 100px 8%;
+    background:
+        radial-gradient(circle at 50% 0%, rgba(212,175,55,0.13), transparent 45%),
+        var(--navy);
+    color: var(--white);
+}
+
+.contact h2 {
+    max-width: 780px;
+    margin: 0 auto 22px;
+    font-size: clamp(29px, 4vw, 42px);
+    line-height: 1.25;
+}
+
+.contact p {
+    max-width: 720px;
+    margin: 0 auto 32px;
+    color: #E0E7F2;
+}
+
+/* =========================================
+   PREMIUM PARENT ENQUIRY EXPERIENCE
+========================================= */
+
+.enquiry-section {
+    padding: 110px 8%;
+    background: var(--cream);
+}
+
+.enquiry-container {
+    max-width: 950px;
+    margin: auto;
+    padding: 55px;
+    background: var(--white);
+    border-radius: 18px;
+    border: 1px solid rgba(11, 31, 77, 0.06);
+    box-shadow: 0 15px 45px rgba(11, 31, 77, 0.08);
+}
+
+.enquiry-section .section-heading {
+    margin-bottom: 45px;
+}
+
+.enquiry-section .section-heading h2 {
+    color: var(--navy);
+}
+
+.enquiry-section .section-heading p {
+    color: var(--muted);
+}
+
+/* FORM LAYOUT */
+
+.enquiry-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+/* FORM LABELS */
+
+.form-group label {
+    margin-bottom: 9px;
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* INPUT FIELDS */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px 16px;
+    border: 1px solid #DDE2EA;
+    border-radius: 8px;
+    background: #FAFBFD;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: #AAB5C5;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--gold);
+    background: var(--white);
+    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.13);
+}
+
+/* TEXT AREAS */
+
+.form-group textarea {
+    min-height: 135px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+/* HOMESCHOOLING DETAILS */
+
+.homeschool-details {
+    grid-column: 1 / -1;
+    padding: 28px;
+    background: #F7F8FB;
+    border: 1px solid #E5E9F0;
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+}
+
+.homeschool-details h3 {
+    color: var(--navy);
+    margin-bottom: 22px;
+    font-size: 19px;
+}
+
+/* SUBMIT BUTTON */
+
+.enquiry-form button {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 55px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+.enquiry-form button:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(11, 31, 77, 0.12);
+}
+
+/* FORM STATUS */
+
+#form-status {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 700px) {
+    .enquiry-section {
+        padding: 75px 5%;
+    }
+
+    .enquiry-container {
+        padding: 30px 22px;
+    }
+
+    .enquiry-form {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .form-group.full-width {
+        grid-column: 1;
+    }
+
+    .homeschool-details {
+        padding: 20px;
+    }
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: var(--navy-dark);
+    color: var(--white);
+    padding: 65px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 45px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: left;
+}
+
+.footer-brand h2 {
+    color: var(--gold);
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+.footer-brand p,
+.footer-contact p {
+    color: #D5DCE8;
+    margin-top: 10px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    display: block;
+    color: #D5DCE8;
+    text-decoration: none;
+    margin-bottom: 9px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+    color: #AEB9CA;
+    font-size: 13px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .programme-grid,
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 18px 6%;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .about,
+    .programmes,
+    .why-eap,
+    .contact,
+    .enquiry-section {
+        padding: 70px 6%;
+    }
+
+    .enquiry-container {
+        padding: 30px 22px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .programme-grid,
+    .features,
+    .enquiry-form,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width,
+    .enquiry-form button {
+        grid-column: auto;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    .footer-content {
+        text-align: center;
+    }
+
+    .contact h2 {
+        font-size: 30px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+/* =========================================
+   HOW EAP WORKS
+========================================= */
+
+.how-it-works {
+    padding: 110px 8%;
+    background: var(--white);
+}
+
+.section-heading {
+    max-width: 720px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.step-card {
+    padding: 35px 25px;
+    background: var(--cream);
+    border-radius: 14px;
+    border-bottom: 4px solid var(--gold);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(11, 31, 77, 0.10);
+}
+
+.step-number {
+    color: var(--gold);
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.step-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+.step-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .how-it-works {
+        padding: 75px 6%;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* =========================================
+   EAP FOUNDER INTRODUCTION
+========================================= */
+
+.founder-intro {
+    max-width: 900px;
+    margin: 70px auto 0;
+    padding: 55px;
+    background: var(--cream);
+    border-left: 5px solid var(--gold);
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(11, 31, 77, 0.07);
+}
+
+.founder-intro h2 {
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.4;
+    margin: 15px 0 22px;
+}
+
+.founder-intro p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.founder-intro h3 {
+    color: var(--navy);
+    font-size: 23px;
+    margin-top: 30px;
+    margin-bottom: 6px;
+}
+
+.founder-role {
+    display: block;
+    color: #98751C;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .founder-intro {
+        padding: 30px 22px;
+        margin-top: 45px;
+    }
+
+    .founder-intro h2 {
+        font-size: 25px;
+    }
+
+    .founder-intro p {
+        font-size: 15px;
+    }
+}
